@@ -1,0 +1,14 @@
+{
+  "name": "standard-04",
+  "volume_mm": [
+    220,
+    220,
+    250
+  ],
+  "margin_mm": 5,
+  "nozzle_mm": 0.4,
+  "line_width_mm": 0.42,
+  "layer_mm": 0.2,
+  "material": "PLA",
+  "clearance_per_side_mm": 0.2
+}

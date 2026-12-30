@@ -1,0 +1,14 @@
+{
+  "name": "compact-025",
+  "volume_mm": [
+    180,
+    180,
+    180
+  ],
+  "margin_mm": 4,
+  "nozzle_mm": 0.25,
+  "line_width_mm": 0.28,
+  "layer_mm": 0.12,
+  "material": "PLA",
+  "clearance_per_side_mm": 0.15
+}

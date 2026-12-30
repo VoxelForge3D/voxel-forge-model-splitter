@@ -1,0 +1,7 @@
+interface:
+  display_name: "Voxel Forge Model Splitter"
+  short_description: "Split STL and 3MF models with keyed joints"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#C04B23"
+  default_prompt: "Use $voxel-forge-model-splitter to split this model by color and verify the alignment joints."

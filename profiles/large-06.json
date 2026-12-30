@@ -1,0 +1,14 @@
+{
+  "name": "large-06",
+  "volume_mm": [
+    300,
+    300,
+    350
+  ],
+  "margin_mm": 8,
+  "nozzle_mm": 0.6,
+  "line_width_mm": 0.66,
+  "layer_mm": 0.28,
+  "material": "PETG",
+  "clearance_per_side_mm": 0.25
+}
